@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Earnings | KaamSetu</title>
+    <meta name="description" content="KaamSetu Provider Earnings">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="logo" href="index.html">
+            <i>⚒</i>
+            <span>Kaam<b>Setu</b></span>
+        </a>
+
+        <input type="checkbox" id="nt" aria-label="Toggle menu">
+        <label class="burger" for="nt">☰</label>
+
+        <nav class="nav-links">
+            <a href="provider-dashboard.html">Dashboard</a>
+            <a href="provider-requests.html">Requests</a>
+            <a href="provider-services.html">My services</a>
+            <a href="provider-earnings.html" class="on">Earnings</a>
+            <a href="provider-profile.html">Profile</a>
+            <a class="btn btn-sm" href="login.html">Log out</a>
+        </nav>
+    </div>
+</header>
+
+<div class="subnav">
+    <div class="wrap">
+        <a href="provider-dashboard.html">Overview</a>
+        <a href="provider-requests.html">Job requests</a>
+        <a href="provider-services.html">Services &amp; pricing</a>
+        <a href="provider-earnings.html" class="on">Earnings</a>
+        <a href="provider-profile.html">Profile &amp; verification</a>
+    </div>
+</div>
+
+<main>
+    <div class="wrap">
+
+        <div class="pagehead">
+            <h1>Earnings</h1>
+            <p class="muted">Your completed job earnings.</p>
+        </div>
+
+        <div class="grid g3">
+
+            <div class="card stat">
+                <span>This month</span>
+                <b id="monthlyEarningsValue">Loading...</b>
+                <em>Completed bookings</em>
+            </div>
+
+            <div class="card stat">
+                <span>Available to withdraw</span>
+                <b id="withdrawableEarningsValue">Not available</b>
+                <em>Payment system not connected</em>
+            </div>
+
+            <div class="card stat">
+                <span>Estimated platform fee</span>
+                <b id="platformFeeValue">Loading...</b>
+                <em>Estimated at 10%</em>
+            </div>
+
+        </div>
+
+        <div class="card mt">
+            <h3>Last 7 days</h3>
+
+            <div class="bar" id="earningsWeeklyChart">
+                <p class="muted">Loading earnings...</p>
+            </div>
+
+            <div class="bar-l">
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                <span>Sun</span>
+            </div>
+        </div>
+
+        <div class="card mt">
+
+            <div class="flex between" style="margin-bottom:16px">
+                <h3>Recent completed jobs</h3>
+            </div>
+
+            <div id="recentEarningsList">
+                <p class="muted">Loading recent jobs...</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div style="height:40px"></div>
+</main>
+
+<footer class="foot">
+    <div class="wrap">
+
+        <div class="grid">
+
+            <div>
+                <a class="logo" href="index.html">
+                    <i>⚒</i>
+                    <span>Kaam<b>Setu</b></span>
+                </a>
+
+                <p class="muted small" style="margin-top:10px;max-width:280px">
+                    Har zaroorat ka, bharosemand saathi.
+                    Verified local professionals, one tap away.
+                </p>
+            </div>
+
+            <div>
+                <h4>Customers</h4>
+                <a href="services.html">Find services</a>
+                <a href="my-bookings.html">My bookings</a>
+                <a href="signup.html">Create account</a>
+            </div>
+
+            <div>
+                <h4>Providers</h4>
+                <a href="signup.html">Join as provider</a>
+                <a href="provider-dashboard.html">Provider dashboard</a>
+                <a href="provider-earnings.html">Earnings</a>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <a href="#">About KaamSetu</a>
+                <a href="#">Help centre</a>
+                <a href="#">Privacy &amp; terms</a>
+            </div>
+
+        </div>
+
+        <p class="copy">© 2026 KaamSetu. All rights reserved.</p>
+
+    </div>
+</footer>
+
+<script src="js/auth.js"></script>
+<script>
+    checkAuth("provider");
+</script>
+<script src="js/provider-earnings.js"></script>
+
+</body>
+</html>

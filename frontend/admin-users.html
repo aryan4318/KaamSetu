@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Users | KaamSetu</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h2>KaamSetu Admin Panel</h2>
+        <button id="adminLogoutBtn">Logout</button>
+    </header>
+
+    <main class="container">
+        <h1>Manage Users</h1>
+        <p>View and manage customers and service providers.</p>
+
+        <input
+            type="text"
+            id="userSearch"
+            placeholder="Search by name, email or mobile..."
+        >
+
+        <div id="usersList">
+            Loading users...
+        </div>
+
+        <!-- User Details Modal -->
+<div id="userDetailsModal" class="user-modal">
+    <div class="user-modal-card">
+
+        <button id="closeUserModal" class="modal-close">&times;</button>
+
+        <h2>User Details</h2>
+
+        <div id="userDetailsContent"></div>
+
+    </div>
+</div>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script>checkAuth("admin");</script>
+    <script src="js/admin-users.js"></script>
+
+</body>
+</html>

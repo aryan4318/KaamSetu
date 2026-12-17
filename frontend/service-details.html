@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service Details | KaamSetu</title>
+<meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+<div class="wrap">
+<a class="logo" href="index.html"><i>⚒</i><span>Kaam<b>Setu</b></span></a>
+
+<input type="checkbox" id="nt" aria-label="Toggle menu">
+<label class="burger" for="nt">☰</label>
+
+<nav class="nav-links">
+<a href="customer-dashboard.html">Home</a>
+<a href="services.html">Find services</a>
+<a href="my-bookings.html">My bookings</a>
+<a href="customer-profile.html">Profile</a>
+<a class="btn btn-sm" href="#" onclick="logout(); return false;">Log out</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="sec">
+<div class="wrap">
+
+<div class="pagehead">
+<h1>Service Details</h1>
+<p class="muted">Know more about the service provider.</p>
+</div>
+
+<div id="serviceDetailsContainer">
+<div class="card">
+<p class="muted">Loading service details...</p>
+</div>
+</div>
+
+<div style="margin-top:20px">
+<a href="customer-dashboard.html" class="btn">← Back to Dashboard</a>
+</div>
+
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<p class="copy">© 2026 KaamSetu. All rights reserved.</p>
+</div>
+</footer>
+
+<script src="js/auth.js"></script>
+<script>
+checkAuth("customer");
+</script>
+<script src="js/service-details.js"></script>
+
+</body>
+</html>

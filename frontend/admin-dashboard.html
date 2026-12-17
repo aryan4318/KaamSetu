@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | KaamSetu</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <h2>KaamSetu Admin Panel</h2>
+        <button id="adminLogoutBtn">Logout</button>
+    </header>
+
+    <main class="container">
+
+        <h1>Welcome, Admin!</h1>
+        <a href="admin-users.html">Manage Users</a>
+        <p>Manage your KaamSetu platform from here.</p>
+
+        <section class="dashboard-grid">
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <h2 id="totalUsers">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Providers</h3>
+                <h2 id="totalProviders">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Services</h3>
+                <h2 id="totalServices">Loading...</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <h2 id="totalBookings">Loading...</h2>
+            </div>
+
+        </section>
+
+        <section class="card" style="margin-top:25px;">
+            <h2>Admin Panel</h2>
+            <p id="adminMessage">Connecting to server...</p>
+        </section>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script>checkAuth("admin");</script>
+    <script src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

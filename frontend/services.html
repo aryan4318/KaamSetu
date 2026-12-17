@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Find services | KaamSetu</title>
+    <meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="logo" href="index.html">
+            <i>⚒</i>
+            <span>Kaam<b>Setu</b></span>
+        </a>
+
+        <input type="checkbox" id="nt" aria-label="Toggle menu">
+        <label class="burger" for="nt">☰</label>
+
+        <nav class="nav-links">
+            <a href="customer-dashboard.html">Home</a>
+            <a href="services.html" class="on">Find services</a>
+            <a href="my-bookings.html">My bookings</a>
+            <a href="customer-profile.html">Profile</a>
+            <a class="btn btn-sm" href="#" onclick="logout(); return false;">Log out</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="wrap">
+
+        <div class="pagehead">
+            <h1>Find a service provider</h1>
+            <p class="muted" id="servicesCount">Loading available services...</p>
+        </div>
+
+        <form class="searchbar" id="servicesSearchForm">
+            <input
+                type="text"
+                id="serviceSearchInput"
+                placeholder="Search service or provider name"
+                aria-label="Search service or provider name"
+            >
+
+            <select id="serviceAreaFilter" aria-label="Select area">
+                <option value="">All areas</option>
+            </select>
+
+            <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+
+        <div class="chips mt">
+            <button type="button" class="chip on" data-category="all">All</button>
+            <button type="button" class="chip" data-category="electrician">Electrician</button>
+            <button type="button" class="chip" data-category="plumber">Plumber</button>
+            <button type="button" class="chip" data-category="cleaning">Cleaning</button>
+            <button type="button" class="chip" data-category="ac">AC repair</button>
+            <button type="button" class="chip" data-category="carpenter">Carpenter</button>
+            <button type="button" class="chip" data-category="salon">Salon at home</button>
+        </div>
+
+        <div class="flex wrapf mt">
+            <select id="serviceSortFilter" style="width:auto" aria-label="Sort services">
+                <option value="newest">Sort: Newest first</option>
+                <option value="low-high">Price: Low to high</option>
+                <option value="high-low">Price: High to low</option>
+            </select>
+        </div>
+
+    </div>
+
+    <section class="sec" style="padding-top:28px">
+        <div class="wrap">
+            <div class="grid g3" id="servicesList">
+                <div class="card">
+                    <p class="muted">Loading services...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <p>© 2026 KaamSetu. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/auth.js"></script>
+<script>
+    checkAuth("customer");
+</script>
+<script src="js/services.js"></script>
+
+</body>
+</html>

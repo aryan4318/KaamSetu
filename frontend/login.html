@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in | KaamSetu</title>
+<meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="nav">
+    <div class="wrap">
+        <a class="logo" href="index.html">
+            <i>⚒</i><span>Kaam<b>Setu</b></span></a><input type="checkbox" id="nt" aria-label="Toggle menu"><label class="burger" for="nt">☰</label><nav class="nav-links"><a href="index.html#services">Services</a><a href="index.html#how">How it works</a><a href="index.html#join">For providers</a><a class="btn" href="login.html">Log in</a><a class="btn btn-primary" href="signup.html">Sign up</a></nav></div></header><main><div class="auth"><div class="auth-side"><a class="logo" href="index.html"><i>⚒</i><span>Kaam<b>Setu</b></span></a><h2>Welcome back.</h2><p class="muted">Har zaroorat ka, bharosemand saathi.</p><ul><li>Rebook your trusted providers</li><li>Track every booking in one place</li><li>Providers: check new job requests</li></ul></div>
+<div class="auth-box">
+    
+
+<form id="loginForm">
+    <h1>Log in</h1>
+    <p class="muted" style="margin-bottom:22px">
+        Enter your details to continue.
+    </p>
+
+    <div class="field">
+        <label>Email or mobile number</label>
+        <input
+            type="text"
+            id="loginValue"
+            placeholder="you@example.com or mobile number"
+            required
+        >
+    </div>
+
+    <div class="field">
+        <label>Password</label>
+        <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter your password"
+            required
+        >
+    </div>
+
+    <div id="loginMessage" role="alert"></div>
+
+    <div class="flex between" style="margin-bottom:16px">
+        <label class="check" style="margin:0">
+            <input type="checkbox" id="rememberMe">
+            Remember me
+        </label>
+        <a class="small" style="color:var(--lav)" href="#">
+            Forgot password?
+        </a>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-block" id="loginButton">
+        Log in
+    </button>
+
+    <div class="or">or</div>
+
+    <button type="button" class="btn btn-block">
+        Continue with Google
+    </button>
+
+    <p class="muted small" style="margin-top:14px;text-align:center">
+    Are you an Admin?
+    <a href="admin-login.html" style="color:var(--lav);font-weight:600">
+        Admin Login
+    </a>
+</p>
+</form>
+
+
+</div></div>
+<script src="js/login.js"></script>
+</main></body></html>

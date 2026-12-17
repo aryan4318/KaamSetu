@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Job requests | KaamSetu</title>
+    <meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+    <div class="wrap">
+
+        <a class="logo" href="index.html">
+            <i>⚒</i>
+            <span>Kaam<b>Setu</b></span>
+        </a>
+
+        <input type="checkbox" id="nt" aria-label="Toggle menu">
+        <label class="burger" for="nt">☰</label>
+
+        <nav class="nav-links">
+            <a href="provider-dashboard.html">Dashboard</a>
+            <a href="provider-requests.html" class="on">Requests</a>
+            <a href="provider-services.html">My services</a>
+            <a href="provider-earnings.html">Earnings</a>
+            <a href="provider-profile.html">Profile</a>
+            <a class="btn btn-sm" href="#" onclick="logout(); return false;">Log out</a>
+        </nav>
+
+    </div>
+</header>
+
+<div class="subnav">
+    <div class="wrap">
+        <a href="provider-dashboard.html">Overview</a>
+        <a href="provider-requests.html" class="on">Job requests</a>
+        <a href="provider-services.html">Services &amp; pricing</a>
+        <a href="provider-earnings.html">Earnings</a>
+        <a href="provider-profile.html">Profile &amp; verification</a>
+    </div>
+</div>
+
+<main>
+
+    <div class="wrap">
+
+        <div class="pagehead">
+            <h1>Job requests</h1>
+            <p class="muted">Accept jobs that fit your schedule.</p>
+        </div>
+
+        <div class="chips" style="margin-bottom:20px">
+    <button type="button" class="chip on" data-status="all">All requests</button>
+    <button type="button" class="chip" data-status="pending">Pending</button>
+    <button type="button" class="chip" data-status="accepted">Accepted</button>
+    <button type="button" class="chip" data-status="rejected">Rejected</button>
+</div>
+
+        <!-- Dynamic Booking Requests -->
+
+        <div id="providerRequestsList" class="grid g2">
+
+            <p class="muted">Loading booking requests...</p>
+
+        </div>
+
+    </div>
+
+    <div style="height:40px"></div>
+
+</main>
+
+<footer class="foot">
+
+    <div class="wrap">
+
+        <div class="grid">
+
+            <div>
+                <a class="logo" href="index.html">
+                    <i>⚒</i>
+                    <span>Kaam<b>Setu</b></span>
+                </a>
+
+                <p class="muted small" style="margin-top:10px;max-width:280px">
+                    Har zaroorat ka, bharosemand saathi. Verified local professionals, one tap away.
+                </p>
+            </div>
+
+            <div>
+                <h4>Customers</h4>
+                <a href="services.html">Find services</a>
+                <a href="my-bookings.html">My bookings</a>
+                <a href="signup.html">Create account</a>
+            </div>
+
+            <div>
+                <h4>Providers</h4>
+                <a href="signup.html">Join as provider</a>
+                <a href="provider-dashboard.html">Provider dashboard</a>
+                <a href="provider-earnings.html">Earnings</a>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <a href="#">About KaamSetu</a>
+                <a href="#">Help centre</a>
+                <a href="#">Privacy &amp; terms</a>
+            </div>
+
+        </div>
+
+        <p class="copy">© 2026 KaamSetu. All rights reserved.</p>
+
+    </div>
+
+</footer>
+
+<script src="js/auth.js"></script>
+
+<script>
+    checkAuth("provider");
+</script>
+
+<script src="js/provider-requests.js"></script>
+
+</body>
+</html>

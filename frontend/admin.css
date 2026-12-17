@@ -1,0 +1,423 @@
+
+/* =================================
+   KAAMSETU ADMIN PANEL
+   Premium Dark Green & Gold Theme
+================================= */
+
+:root {
+    --admin-bg: #08130F;
+    --admin-card: #11231B;
+    --admin-card-hover: #172D23;
+    --admin-gold: #D6B46A;
+    --admin-gold-light: #F0D99B;
+    --admin-text: #F4F5EF;
+    --admin-muted: #9BA99F;
+    --admin-border: rgba(214,180,106,0.18);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top right, rgba(214,180,106,0.08), transparent 35%),
+        var(--admin-bg);
+    color: var(--admin-text);
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.dashboard-header {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0D1D16;
+    border-bottom: 1px solid var(--admin-border);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+}
+
+.dashboard-header h2 {
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--admin-gold);
+}
+
+/* LOGOUT BUTTON */
+
+#adminLogoutBtn {
+    padding: 10px 22px;
+    border: 1px solid var(--admin-gold);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--admin-gold-light);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#adminLogoutBtn:hover {
+    background: var(--admin-gold);
+    color: #08130F;
+    transform: translateY(-2px);
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 55px auto;
+}
+
+/* PAGE HEADINGS */
+
+.container > h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--admin-gold-light);
+}
+
+.container > p {
+    color: var(--admin-muted);
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* DASHBOARD GRID */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+/* DASHBOARD STAT CARDS */
+
+.dashboard-grid .card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px 23px;
+    min-height: 155px;
+    background: linear-gradient(145deg, #14291F, #0F2018);
+    border: 1px solid var(--admin-border);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.dashboard-grid .card::after {
+    content: "";
+    position: absolute;
+    top: -35px;
+    right: -35px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(214,180,106,0.07);
+}
+
+.dashboard-grid .card:hover {
+    transform: translateY(-6px);
+    background: var(--admin-card-hover);
+    border-color: var(--admin-gold);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.dashboard-grid .card h3 {
+    position: relative;
+    z-index: 1;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--admin-muted);
+    margin-bottom: 18px;
+}
+
+.dashboard-grid .card h2 {
+    position: relative;
+    z-index: 1;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--admin-gold);
+}
+
+/* ADMIN PANEL STATUS */
+
+.container > .card {
+    margin-top: 30px;
+    padding: 28px;
+    background: var(--admin-card);
+    border: 1px solid var(--admin-border);
+    border-radius: 15px;
+}
+
+.container > .card h2 {
+    font-size: 21px;
+    color: var(--admin-gold-light);
+    margin-bottom: 12px;
+}
+
+.container > .card p {
+    color: var(--admin-muted);
+    font-size: 15px;
+}
+
+/* =================================
+   MANAGE USERS PAGE
+================================= */
+
+/* SEARCH INPUT */
+
+#userSearch {
+    width: 100%;
+    max-width: 550px;
+    padding: 15px 18px;
+    margin-bottom: 30px;
+    background: #102119;
+    border: 1px solid var(--admin-border);
+    border-radius: 10px;
+    outline: none;
+    color: var(--admin-text);
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+#userSearch::placeholder {
+    color: var(--admin-muted);
+}
+
+#userSearch:focus {
+    border-color: var(--admin-gold);
+    box-shadow: 0 0 12px rgba(214,180,106,0.12);
+}
+
+/* USERS LIST */
+
+#usersList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* USER CARDS */
+
+#usersList .card {
+    padding: 25px;
+    background: linear-gradient(145deg, #14291F, #0F2018);
+    border: 1px solid var(--admin-border);
+    border-radius: 15px;
+    transition: 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+#usersList .card:hover {
+    transform: translateY(-4px);
+    border-color: var(--admin-gold);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+#usersList .card h3 {
+    color: var(--admin-gold-light);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+#usersList .card p {
+    color: var(--admin-muted);
+    font-size: 14px;
+    margin: 9px 0;
+}
+
+#usersList .card strong {
+    color: var(--admin-text);
+}
+
+/* USER CARD BUTTONS */
+
+#usersList .card button {
+    margin-top: 15px;
+    margin-right: 8px;
+    padding: 10px 20px;
+    background: transparent;
+    color: var(--admin-gold-light);
+    border: 1px solid var(--admin-gold);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#usersList .card button:hover {
+    background: var(--admin-gold);
+    color: var(--admin-bg);
+    transform: translateY(-2px);
+}
+
+/* EMPTY / LOADING MESSAGE */
+
+#usersList > p {
+    color: var(--admin-muted);
+    padding: 20px;
+    background: var(--admin-card);
+    border-radius: 10px;
+}
+
+/* =================================
+   USER DETAILS PREMIUM MODAL
+================================= */
+
+.user-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.82);
+    backdrop-filter: blur(7px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.user-modal.active {
+    display: flex;
+}
+
+.user-modal-card {
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 35px;
+    background: linear-gradient(145deg, #14291F, #0B1912);
+    border: 1px solid var(--admin-gold);
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    animation: modalAppear 0.3s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.user-modal-card h2 {
+    color: var(--admin-gold-light);
+    font-size: 25px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    background: transparent;
+    border: none;
+    color: var(--admin-gold);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#userDetailsContent p {
+    padding: 11px 0;
+    color: var(--admin-muted);
+    border-bottom: 1px solid var(--admin-border);
+    overflow-wrap: anywhere;
+}
+
+#userDetailsContent strong {
+    color: var(--admin-gold-light);
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 950px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #usersList {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        padding: 15px 5%;
+    }
+
+    .dashboard-header h2 {
+        font-size: 18px;
+    }
+
+    #adminLogoutBtn {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .container {
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .container > h1 {
+        font-size: 26px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .dashboard-grid .card {
+        min-height: 130px;
+        padding: 23px;
+    }
+
+    .dashboard-grid .card h2 {
+        font-size: 28px;
+    }
+
+    #userSearch {
+        max-width: 100%;
+    }
+
+    #usersList .card {
+        padding: 20px;
+    }
+
+    #usersList .card h3 {
+        font-size: 19px;
+    }
+
+    .user-modal-card {
+        padding: 25px 20px;
+    }
+}

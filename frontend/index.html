@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | KaamSetu</title>
+<meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<script src="app.js" defer></script>
+</head>
+
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="logo" href="index.html"><i>⚒</i><span>Kaam<b>Setu</b></span></a>
+        <input type="checkbox" id="nt" aria-label="Toggle menu">
+        <label class="burger" for="nt">☰</label>
+
+        <nav class="nav-links">
+            <a href="index.html#services">Services</a>
+            <a href="index.html#how">How it works</a>
+            <a href="index.html#join">For providers</a>
+            <a class="btn" href="login.html">Log in</a>
+            <a class="btn btn-primary" href="signup.html">Sign up</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="wrap">
+        <div>
+            <h1>Har zaroorat ka, <em>bharosemand saathi.</em></h1>
+            <p class="lead">Book verified electricians, plumbers, cleaners and more near you. Clear prices, real reviews, and work that is done on time.</p>
+
+            <form class="searchbar" action="services.html">
+                <select aria-label="Service">
+                    <option>What do you need?</option>
+                    <option>Electrician</option>
+                    <option>Plumber</option>
+                    <option>Home cleaning</option>
+                    <option>AC repair</option>
+                </select>
+                <input placeholder="Your area, e.g. Baner" aria-label="Area">
+                <button class="btn btn-primary">Search</button>
+            </form>
+
+            <div class="trust">
+                <span><b>1,500+</b> verified providers</span>
+                <span><b>4.8★</b> average rating</span>
+                <span><b>25,000+</b> jobs done</span>
+            </div>
+        </div>
+
+        <div class="bridge">
+            <div class="card c">
+                <div class="flex">
+                    <div class="av alt">AK</div>
+                    <div>
+                        <b>Asha needs a plumber</b>
+                        <div class="muted small">Leaking tap · Today, 5 PM · Baner</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="link"></div>
+
+            <div class="card p">
+                <div class="flex">
+                    <div class="av">IS</div>
+                    <div class="grow">
+                        <b>Imran Shaikh accepted</b>
+                        <div class="muted small">Plumber · arrives in 40 min</div>
+                    </div>
+                    <span class="badge b-ok">✓ Verified</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="sec" id="services">
+    <div class="wrap">
+
+        <div class="sec-h flex between wrapf">
+            <div>
+                <h2>Popular services</h2>
+                <p>Pick a category to see providers in your area.</p>
+            </div>
+
+            <a class="btn" href="login.html">See all services</a>
+        </div>
+
+        <div class="grid g4">
+
+            <a class="card cat" href="login.html">
+                <span class="ic">⚡</span>
+                <b>Electrician</b><br>
+                <small data-category-count="Electrician">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">🔧</span>
+                <b>Plumber</b><br>
+                <small data-category-count="Plumber">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">🧹</span>
+                <b>Cleaning</b><br>
+                <small data-category-count="Cleaning">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">❄️</span>
+                <b>AC repair</b><br>
+                <small data-category-count="AC repair">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">🪚</span>
+                <b>Carpenter</b><br>
+                <small data-category-count="Carpenter">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">🎨</span>
+                <b>Painter</b><br>
+                <small data-category-count="Painter">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">💇</span>
+                <b>Salon at home</b><br>
+                <small data-category-count="Salon at home">Loading...</small>
+            </a>
+
+            <a class="card cat" href="login.html">
+                <span class="ic">📦</span>
+                <b>Packers &amp; movers</b><br>
+                <small data-category-count="Packers & movers">Loading...</small>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+
+
+<section class="sec" id="how" style="padding-top:0">
+    <div class="wrap">
+        <div class="sec-h">
+            <h2>How KaamSetu works</h2>
+        </div>
+
+        <div class="grid g3 how">
+            <div class="card">
+                <h3>Search</h3>
+                <p class="muted">Choose a service and your area. Compare ratings, prices and distance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Book a slot</h3>
+                <p class="muted">Pick a date and time, describe the job, and see the estimate upfront.</p>
+            </div>
+
+            <div class="card">
+                <h3>Get it done, then review</h3>
+                <p class="muted">Pay after the work is finished and rate your provider to help others.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="sec" id="join" style="padding-top:0">
+    <div class="wrap">
+        <div class="dual">
+
+            <div class="card">
+                <h3>I need a service</h3>
+                <p class="muted">For homes and small businesses.</p>
+                <ul>
+                    <li>Verified, background-checked providers</li>
+                    <li>Upfront prices, no surprise charges</li>
+                    <li>Track and manage all bookings</li>
+                </ul>
+                <a class="btn btn-primary" href="signup.html">Sign up as customer</a>
+            </div>
+
+            <div class="card">
+                <h3>I offer a service</h3>
+                <p class="muted">For electricians, cleaners, technicians and more.</p>
+                <ul>
+                    <li>Get job requests near you</li>
+                    <li>Set your own prices and hours</li>
+                    <li>Build your rating and earn more</li>
+                </ul>
+                <a class="btn" href="signup.html">Join as provider</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="wrap">
+    <div class="cta">
+        <h2>Need help at home today?</h2>
+        <p>Book a verified professional in under two minutes.</p>
+        <a class="btn" href="services.html">Find a provider</a>
+    </div>
+</section>
+
+</main>
+
+
+<footer class="foot">
+    <div class="wrap">
+        <div class="grid">
+
+            <div>
+                <a class="logo" href="index.html"><i>⚒</i><span>Kaam<b>Setu</b></span></a>
+                <p class="muted small" style="margin-top:10px;max-width:280px">Har zaroorat ka, bharosemand saathi. Verified local professionals, one tap away.</p>
+            </div>
+
+            <div>
+                <h4>Customers</h4>
+                <a href="services.html">Find services</a>
+                <a href="my-bookings.html">My bookings</a>
+                <a href="signup.html">Create account</a>
+            </div>
+
+            <div>
+                <h4>Providers</h4>
+                <a href="signup.html">Join as provider</a>
+                <a href="provider-dashboard.html">Provider dashboard</a>
+                <a href="provider-earnings.html">Earnings</a>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <a href="#">About KaamSetu</a>
+                <a href="#">Help centre</a>
+                <a href="#">Privacy &amp; terms</a>
+            </div>
+
+        </div>
+
+        <p class="copy">© 2026 KaamSetu. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Provider dashboard | KaamSetu</title>
+    <meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+    <div class="wrap">
+        <a class="logo" href="index.html">
+            <i>⚒</i>
+            <span>Kaam<b>Setu</b></span>
+        </a>
+
+        <input type="checkbox" id="nt" aria-label="Toggle menu">
+        <label class="burger" for="nt">☰</label>
+
+        <nav class="nav-links">
+            <a href="provider-dashboard.html" class="on">Dashboard</a>
+            <a href="provider-requests.html">Requests</a>
+            <a href="provider-services.html">My services</a>
+            <a href="provider-earnings.html">Earnings</a>
+            <a href="provider-profile.html">Profile</a>
+            <a class="btn btn-sm" href="#" onclick="logout(); return false;">Log out</a>
+        </nav>
+    </div>
+</header>
+
+<div class="subnav">
+    <div class="wrap">
+        <a href="provider-dashboard.html" class="on">Overview</a>
+        <a href="provider-requests.html">Job requests</a>
+        <a href="provider-services.html">Services &amp; pricing</a>
+        <a href="provider-earnings.html">Earnings</a>
+        <a href="provider-profile.html">Profile &amp; verification</a>
+    </div>
+</div>
+
+<main>
+<div class="wrap">
+
+    <div class="pagehead flex between wrapf">
+        <div>
+            <h1>Namaste, <span id="providerDashboardName">Loading...</span> 👋</h1>
+            <p class="muted">Here is how your work is going this week.</p>
+        </div>
+
+        <label class="switch card" style="padding:10px 16px">
+            <input type="checkbox" id="providerAvailability">
+            Available for jobs
+        </label>
+    </div>
+
+    <div class="grid g4">
+
+        <div class="card stat">
+            <span>This week's earnings</span>
+            <b id="weeklyEarningsValue">Loading...</b>
+            <em id="weeklyEarningsInfo">Calculating earnings...</em>
+        </div>
+
+        <div class="card stat">
+            <span>Jobs completed</span>
+            <b id="completedJobsValue">Loading...</b>
+            <em id="completedJobsInfo">Fetching completed jobs...</em>
+        </div>
+
+        <div class="card stat">
+            <span>Rating</span>
+            <b id="providerRatingValue">Loading...</b>
+            <em id="totalReviewsValue">Fetching reviews...</em>
+        </div>
+
+        <div class="card stat">
+            <span>Pending requests</span>
+            <b id="pendingRequestsValue">Loading...</b>
+            <em id="pendingRequestsInfo">Fetching requests...</em>
+        </div>
+
+    </div>
+
+    <div class="split mt">
+
+        <!-- Dynamic Booking Requests -->
+        <div class="card">
+            <div class="flex between" style="margin-bottom:18px">
+                <h3>New job requests</h3>
+                <a class="small" style="color:var(--lav)" href="provider-requests.html">View all</a>
+            </div>
+
+            <div id="providerBookingRequests">
+                <p class="muted small">Loading booking requests...</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 style="margin-bottom:14px">Profile strength</h3>
+
+            <div class="steps" style="margin:0 0 12px">
+                <i class="d"></i>
+                <i class="d"></i>
+                <i class="d"></i>
+                <i></i>
+            </div>
+
+            <p class="muted small">
+                Add 3 more work photos to reach 100% and get more bookings.
+            </p>
+
+            <div class="kv" style="margin-top:12px">
+                <span>Verification</span>
+                <span class="badge b-ok">✓ Verified</span>
+            </div>
+
+            <a class="btn btn-block mt" href="provider-profile.html">Complete profile</a>
+        </div>
+
+    </div>
+
+    <div class="card mt">
+        <h3 style="margin-bottom:6px">Latest Reviews</h3>
+
+        <div id="latestReviewsList">
+            <p class="muted small">Loading reviews...</p>
+        </div>
+    </div>
+
+</div>
+
+<div style="height:40px"></div>
+</main>
+
+<footer class="foot">
+    <div class="wrap">
+
+        <div class="grid">
+
+            <div>
+                <a class="logo" href="index.html">
+                    <i>⚒</i>
+                    <span>Kaam<b>Setu</b></span>
+                </a>
+
+                <p class="muted small" style="margin-top:10px;max-width:280px">
+                    Har zaroorat ka, bharosemand saathi. Verified local professionals, one tap away.
+                </p>
+            </div>
+
+            <div>
+                <h4>Customers</h4>
+                <a href="services.html">Find services</a>
+                <a href="my-bookings.html">My bookings</a>
+                <a href="signup.html">Create account</a>
+            </div>
+
+            <div>
+                <h4>Providers</h4>
+                <a href="signup.html">Join as provider</a>
+                <a href="provider-dashboard.html">Provider dashboard</a>
+                <a href="provider-earnings.html">Earnings</a>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <a href="#">About KaamSetu</a>
+                <a href="#">Help centre</a>
+                <a href="#">Privacy &amp; terms</a>
+            </div>
+
+        </div>
+
+        <p class="copy">© 2026 KaamSetu. All rights reserved.</p>
+
+    </div>
+</footer>
+
+<script src="js/auth.js"></script>
+
+<script>
+    checkAuth("provider");
+</script>
+
+<script src="js/provider-dashboard.js"></script>
+
+</body>
+</html>

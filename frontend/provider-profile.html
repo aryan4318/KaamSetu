@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Profile & Verification | KaamSetu</title>
+
+    <meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Navigation -->
+    <header class="nav">
+        <div class="wrap">
+
+            <a class="logo" href="index.html">
+                <i>⚒</i>
+                <span>Kaam<b>Setu</b></span>
+            </a>
+
+            <input type="checkbox" id="nt" aria-label="Toggle menu">
+            <label class="burger" for="nt">☰</label>
+
+            <nav class="nav-links">
+
+                <a href="provider-dashboard.html">Dashboard</a>
+                <a href="provider-requests.html">Requests</a>
+                <a href="provider-services.html">My services</a>
+                <a href="provider-earnings.html">Earnings</a>
+                <a href="provider-profile.html" class="on">Profile</a>
+
+                <a class="btn btn-sm" href="#" onclick="logout(); return false;">Log out</a>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Provider Sub Navigation -->
+    <div class="subnav">
+        <div class="wrap">
+
+            <a href="provider-dashboard.html">Overview</a>
+            <a href="provider-requests.html">Job requests</a>
+            <a href="provider-services.html">Services &amp; pricing</a>
+            <a href="provider-earnings.html">Earnings</a>
+            <a href="provider-profile.html" class="on">Profile &amp; verification</a>
+
+        </div>
+    </div>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <div class="wrap">
+
+            <div class="pagehead">
+                <h1>Profile &amp; verification</h1>
+                <p class="muted">
+                    A complete, verified profile gets more bookings.
+                </p>
+            </div>
+
+
+            <div class="split">
+
+                <!-- Provider Profile Form -->
+                <form class="card" id="providerProfileForm">
+
+                    <!-- Profile Header -->
+                    <div class="flex" style="margin-bottom:22px">
+
+                        <div class="av lg" id="providerAvatar">
+                            --
+                        </div>
+
+                        <div>
+
+                            <h3 id="providerDisplayName">Loading...</h3>
+
+                            <span class="badge b-ok">
+                                ✓ Verified provider
+                            </span>
+
+                            <br>
+
+                            <!-- Profile Photo Upload -->
+                            <label
+                                for="providerPhotoInput"
+                                class="small"
+                                style="color:var(--lav);cursor:pointer"
+                            >
+                                Change photo
+                            </label>
+
+                            <input
+                                type="file"
+                                id="providerPhotoInput"
+                                accept="image/png,image/jpeg,image/webp"
+                                hidden
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Name and Mobile -->
+                    <div class="f2">
+
+                        <div class="field">
+                            <label>Full name</label>
+
+                            <input
+                                type="text"
+                                id="providerName"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+
+                        <div class="field">
+                            <label>Mobile</label>
+
+                            <input
+                                type="tel"
+                                id="providerMobile"
+                                placeholder="Mobile number"
+                                readonly
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <!-- Service and Experience -->
+                    <div class="f2">
+
+                        <div class="field">
+                            <label>Main service</label>
+
+                            <input
+                                type="text"
+                                id="providerService"
+                                placeholder="Enter your service"
+                            >
+                        </div>
+
+
+                        <div class="field">
+                            <label>Experience (years)</label>
+
+                            <input
+                                type="number"
+                                id="providerExperience"
+                                placeholder="Years of experience"
+                                min="0"
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <!-- About Provider -->
+                    <div class="field">
+
+                        <label>About you</label>
+
+                        <textarea
+                            id="providerAbout"
+                            placeholder="Tell customers about your experience and services"
+                        ></textarea>
+
+                    </div>
+
+
+                   <!-- Work Photos -->
+<div class="field">
+
+    <label>Work photos</label>
+
+    <label for="workPhotosInput" class="upload" style="cursor:pointer">
+        <span>＋</span>
+        <p>Tap to upload photos of your past work</p>
+        <small>JPG or PNG, up to 5 MB each</small>
+    </label>
+
+    <input
+        type="file"
+        id="workPhotosInput"
+        accept="image/png,image/jpeg,image/webp"
+        multiple
+        hidden
+    >
+
+    <div
+        id="workPhotosPreview"
+        style="display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:15px"
+    ></div>
+
+</div>
+
+
+                    <!-- Save Button -->
+                    <button
+                        type="submit"
+                        class="btn btn-primary"
+                        id="saveProviderProfileBtn"
+                    >
+                        Save profile
+                    </button>
+
+                </form>
+
+
+                <!-- Verification Sidebar -->
+                <aside class="card">
+
+                    <h3 style="margin-bottom:14px">
+                        Verification status
+                    </h3>
+
+
+                    <div class="kv">
+                        <span>Mobile number</span>
+                        <span class="badge b-ok">✓ Done</span>
+                    </div>
+
+
+                    <div class="kv">
+                        <span>Aadhaar ID</span>
+                        <span class="badge b-ok">✓ Done</span>
+                    </div>
+
+
+                    <div class="kv">
+                        <span>Skill certificate</span>
+                        <span class="badge b-wait">Under review</span>
+                    </div>
+
+
+                    <div class="kv">
+                        <span>Police verification</span>
+                        <span class="badge b-off">Not added</span>
+                    </div>
+
+
+                    <div class="upload mt">
+                        Upload document
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+        <div style="height:40px"></div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="foot">
+
+        <div class="wrap">
+
+            <div class="grid">
+
+                <div>
+
+                    <a class="logo" href="index.html">
+                        <i>⚒</i>
+                        <span>Kaam<b>Setu</b></span>
+                    </a>
+
+                    <p class="muted small" style="margin-top:10px;max-width:280px">
+                        Har zaroorat ka, bharosemand saathi.
+                        Verified local professionals, one tap away.
+                    </p>
+
+                </div>
+
+
+                <div>
+                    <h4>Customers</h4>
+                    <a href="services.html">Find services</a>
+                    <a href="my-bookings.html">My bookings</a>
+                    <a href="signup.html">Create account</a>
+                </div>
+
+
+                <div>
+                    <h4>Providers</h4>
+                    <a href="signup.html">Join as provider</a>
+                    <a href="provider-dashboard.html">Provider dashboard</a>
+                    <a href="provider-earnings.html">Earnings</a>
+                </div>
+
+
+                <div>
+                    <h4>Company</h4>
+                    <a href="#">About KaamSetu</a>
+                    <a href="#">Help centre</a>
+                    <a href="#">Privacy &amp; terms</a>
+                </div>
+
+            </div>
+
+
+            <p class="copy">
+                © 2026 KaamSetu. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/auth.js"></script>
+
+    <script>
+        checkAuth("provider");
+    </script>
+
+    <script src="js/provider-profile.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer home | KaamSetu</title>
+<meta name="description" content="KaamSetu — Har zaroorat ka, bharosemand saathi.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+<div class="wrap">
+<a class="logo" href="index.html"><i>⚒</i><span>Kaam<b>Setu</b></span></a>
+<input type="checkbox" id="nt" aria-label="Toggle menu">
+<label class="burger" for="nt">☰</label>
+
+<nav class="nav-links">
+<a href="customer-dashboard.html" class="on">Home</a>
+<a href="services.html">Find services</a>
+<a href="my-bookings.html">My bookings</a>
+<a href="customer-profile.html">Profile</a>
+<a class="btn btn-sm" href="#" onclick="logout(); return false;">Log out</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="wrap">
+
+<div class="pagehead">
+<h1>Namaste, <span id="customerDashboardName">Loading...</span> 👋</h1>
+<p class="muted">What do you need help with today?</p>
+</div>
+
+<!-- Search and Filters -->
+<form class="searchbar" id="serviceSearchForm">
+
+<input
+    id="serviceSearchInput"
+    type="text"
+    placeholder="Search electrician, plumber, cleaning…"
+    aria-label="Search service"
+>
+
+<select id="serviceCategoryFilter" aria-label="Service Category">
+    <option value="">All Categories</option>
+    <option value="electrician">Electrician</option>
+    <option value="plumber">Plumber</option>
+    <option value="cleaning">Cleaning</option>
+    <option value="ac">AC Repair</option>
+    <option value="carpenter">Carpenter</option>
+    <option value="painter">Painter</option>
+    <option value="salon">Salon at Home</option>
+    <option value="mover">Packers & Movers</option>
+</select>
+
+<select id="serviceAreaFilter" aria-label="Area">
+    <option value="">All Areas</option>
+</select>
+
+<select id="servicePriceFilter" aria-label="Sort by price">
+    <option value="">Default Price</option>
+    <option value="low">Price: Low to High</option>
+    <option value="high">Price: High to Low</option>
+</select>
+
+<button class="btn btn-primary" type="submit">
+    Search
+</button>
+
+</form>
+
+</div>
+
+<!-- Browse Categories -->
+<section class="sec" style="padding-bottom:0">
+<div class="wrap">
+
+<div class="sec-h">
+<h2>Browse categories</h2>
+</div>
+
+<div class="grid g4">
+
+<a class="card cat" href="services.html"><span class="ic">⚡</span><b>Electrician</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">🔧</span><b>Plumber</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">🧹</span><b>Cleaning</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">❄️</span><b>AC repair</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">🪚</span><b>Carpenter</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">🎨</span><b>Painter</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">💇</span><b>Salon at home</b><br><small>Explore services</small></a>
+
+<a class="card cat" href="services.html"><span class="ic">📦</span><b>Packers &amp; movers</b><br><small>Explore services</small></a>
+
+</div>
+</div>
+</section>
+
+<!-- Available Services -->
+<section class="sec">
+<div class="wrap">
+
+<div class="sec-h">
+<h2>Available Services Near You</h2>
+</div>
+
+<div class="grid g3" id="availableServicesList">
+<div class="card">
+<p class="muted">Loading available services...</p>
+</div>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="foot">
+<div class="wrap">
+
+<div class="grid">
+
+<div>
+<a class="logo" href="index.html"><i>⚒</i><span>Kaam<b>Setu</b></span></a>
+<p class="muted small" style="margin-top:10px;max-width:280px">
+Har zaroorat ka, bharosemand saathi. Verified local professionals, one tap away.
+</p>
+</div>
+
+<div>
+<h4>Customers</h4>
+<a href="services.html">Find services</a>
+<a href="my-bookings.html">My bookings</a>
+<a href="signup.html">Create account</a>
+</div>
+
+<div>
+<h4>Providers</h4>
+<a href="signup.html">Join as provider</a>
+<a href="provider-dashboard.html">Provider dashboard</a>
+<a href="provider-earnings.html">Earnings</a>
+</div>
+
+<div>
+<h4>Company</h4>
+<a href="#">About KaamSetu</a>
+<a href="#">Help centre</a>
+<a href="#">Privacy &amp; terms</a>
+</div>
+
+</div>
+
+<p class="copy">© 2026 KaamSetu. All rights reserved.</p>
+
+</div>
+</footer>
+
+<script src="js/auth.js"></script>
+<script>
+checkAuth("customer");
+</script>
+<script src="js/customer-dashboard.js"></script>
+
+</body>
+</html>
